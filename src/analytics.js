@@ -87,7 +87,7 @@ export function simulateSeason({teamWAR=35,baselineWins=81,iterations=10000,rost
   }
   wins.sort((a,b)=>a-b);
   const percentile=p=>wins[Math.floor((wins.length-1)*p)];
-  const playoffOdds=wins.filter(w=>w>=.88*baselineWins+9).length/wins.length;
+  const playoffOdds=wins.filter(w=>w>=88).length/wins.length;
   return {iterations,mean:average(wins),p10:percentile(.1),median:percentile(.5),p90:percentile(.9),playoffOdds};
 }
 export function teamWindow({age=27,projectedWins=81,prospectDepth=50,payrollRoom=0}={}){

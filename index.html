@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MLB Trade Desk — Trade Simulator</title>
+<style>
+:root{color-scheme:dark;--bg:#08111f;--panel:#111f32;--line:#263a53;--muted:#9db0c7;--text:#f2f6fb;--blue:#63a7ff;--green:#57d69a;--red:#ff7d85;--gold:#f3c76a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#142844 0,#08111f 55%);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:34px 20px 20px;max-width:1180px;margin:auto}h1{font-size:clamp(28px,5vw,44px);line-height:1.05;margin:0 0 10px;letter-spacing:-1.5px}.eyebrow{color:var(--blue);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12px}.sub{color:var(--muted);max-width:760px;margin:0}
+main{max-width:1180px;margin:auto;padding:0 20px 50px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:linear-gradient(180deg,#14243a,#101c2d);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 12px 30px #0003}.panel h2{margin:0 0 14px;font-size:20px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}label{font-size:12px;color:var(--muted);font-weight:700}input,select,textarea{width:100%;background:#091525;color:var(--text);border:1px solid #314963;border-radius:9px;padding:10px 11px;font:inherit;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--blue)}textarea{min-height:180px;resize:vertical;font:13px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace}.hint{font-size:12px;color:var(--muted);margin:7px 0 0}.actions{display:flex;gap:10px;align-items:center;margin:18px 0 22px;flex-wrap:wrap}button{border:0;border-radius:10px;padding:12px 18px;font-weight:800;font-size:14px;cursor:pointer}.primary{background:var(--blue);color:#071322}.secondary{background:#20344d;color:var(--text)}.results{display:none}.results.show{display:block}.resultgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.teamresult{border:1px solid var(--line);border-radius:14px;padding:18px;background:#0b1727}.record{font-size:38px;font-weight:850;letter-spacing:-1.5px;margin:4px 0}.delta{font-weight:800}.positive{color:var(--green)}.negative{color:var(--red)}.verdict{font-size:22px;font-weight:900;letter-spacing:.5px;margin:10px 0}.accept{color:var(--green)}.decline{color:var(--red)}.reason{color:#d8e2ef}.metricrow{display:flex;justify-content:space-between;border-top:1px solid #263a53;padding:8px 0;color:var(--muted);gap:10px}.metricrow strong{color:var(--text);text-align:right}.sectiontitle{margin:26px 0 12px;font-size:20px}.note{border-left:3px solid var(--gold);padding:10px 13px;background:#2a2519;color:#eadbb8;border-radius:0 8px 8px 0;font-size:13px;margin-top:16px}.small{color:var(--muted);font-size:12px}.footer{color:var(--muted);font-size:12px;margin-top:22px}
+@media(max-width:760px){.grid,.resultgrid{grid-template-columns:1fr}.fields{grid-template-columns:1fr 1fr}}
+</style></head>
+<body>
+<header><div class="eyebrow">Front office decision lab</div><h1>MLB Trade Desk</h1><p class="sub">A two-sided trade evaluator. Estimate player contributions, contract surplus, roster fit and the projected standings impact—then see why each front office would accept or walk away.</p></header>
+<main>
+<div class="grid">
+<section class="panel"><h2>Team A</h2><div class="fields">
+<div class="field full"><label for="teamA">TEAM NAME</label><input id="teamA" value="Milwaukee Brewers"></div>
+<div class="field"><label for="winsA">PROJECTED WINS BEFORE TRADE</label><input id="winsA" type="number" min="0" max="162" value="84"></div>
+<div class="field"><label for="needA">NEED / FIT (0.7–1.3)</label><input id="needA" type="number" min=".7" max="1.3" step=".05" value="1.05"></div>
+<div class="field full"><label for="giveA">PLAYERS TEAM A SENDS (JSON)</label><textarea id="giveA">[
+  {"name":"Player A","war":2.5,"age":26,"salary":4,"control":3,"position":"OF"}
+]</textarea></div></div><p class="hint">Salary is total guaranteed dollars remaining in millions. WAR is projected WAR over the evaluation period. Control is seasons remaining, including this season.</p></section>
+<section class="panel"><h2>Team B</h2><div class="fields">
+<div class="field full"><label for="teamB">TEAM NAME</label><input id="teamB" value="Chicago Cubs"></div>
+<div class="field"><label for="winsB">PROJECTED WINS BEFORE TRADE</label><input id="winsB" type="number" min="0" max="162" value="82"></div>
+<div class="field"><label for="needB">NEED / FIT (0.7–1.3)</label><input id="needB" type="number" min=".7" max="1.3" step=".05" value="1.1"></div>
+<div class="field full"><label for="giveB">PLAYERS TEAM B SENDS (JSON)</label><textarea id="giveB">[
+  {"name":"Player B","war":2.0,"age":24,"salary":1,"control":5,"position":"SP"},
+  {"name":"Prospect C","war":0.8,"age":20,"salary":0.1,"control":6,"position":"SS"}
+]</textarea></div></div><p class="hint">Include prospects with conservative projected WAR. For a prospect, use a probability-adjusted MLB WAR estimate rather than an optimistic ceiling.</p></section>
+</div>
+<div class="actions"><button class="primary" id="run">Evaluate trade</button><button class="secondary" id="example">Load example</button><span id="error" class="small" role="alert"></span></div>
+<section class="results" id="results" aria-live="polite">
+<h2 class="sectiontitle">Trade outcome</h2><div class="resultgrid" id="cards"></div>
+<h2 class="sectiontitle">Front-office reasoning</h2><div class="grid" id="reasoning"></div>
+<div class="note"><strong>How to read this:</strong> The record estimate is a simplified full-season equivalent: baseline projected wins plus net projected WAR. It is not a game-by-game forecast and does not model schedule strength, injuries, park effects, playoff odds or replacement acquisitions.</div>
+<p class="footer">This is a transparent analytics model, not a connected MLB database or a live LLM. Enter current projections and contract details yourself. The verdict is a decision-support estimate, not a claim about what a real club will do.</p>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function parsePlayers(id){const x=JSON.parse($(id).value);if(!Array.isArray(x))throw Error('Player lists must be JSON arrays.');for(const p of x){if(!p.name||!Number.isFinite(+p.war)||!Number.isFinite(+p.age)||!Number.isFinite(+p.salary)||!Number.isFinite(+p.control))throw Error('Each player needs name, war, age, salary and control.');}return x;}
+function playerValue(p){const war=+p.war,age=+p.age,salary=+p.salary,control=+p.control;const ageFactor=age<=25?1.18:age<=29?1.08:age<=32?1:age<=35?.86:.72;const controlFactor=1+Math.min(Math.max(control-1,0),5)*.045;const marketValue=war*8*ageFactor*controlFactor;const surplus=marketValue-salary;return {war,age,salary,control,ageFactor,marketValue,surplus,score:war*ageFactor*controlFactor+surplus/8};}
+function teamValue(players,need){return players.reduce((s,p)=>s+playerValue(p).score,0)*need;}
+function teamWar(players){return players.reduce((s,p)=>s+playerValue(p).war,0);}
+function money(players){return players.reduce((s,p)=>s+playerValue(p).salary,0);}
+function explain(team,received,sent,need,net,score){const parts=[];if(net>0)parts.push('adds '+net.toFixed(1)+' projected WAR');else if(net<0)parts.push('gives up '+Math.abs(net).toFixed(1)+' projected WAR');else parts.push('is even in projected WAR');const surplus=received.reduce((s,p)=>s+playerValue(p).surplus,0)-sent.reduce((s,p)=>s+playerValue(p).surplus,0);parts.push((surplus>=0?'improves':'reduces')+' estimated contract surplus by $'+Math.abs(surplus).toFixed(1)+'M');if(need>1.05)parts.push('the roster fit is strong');else if(need<.95)parts.push('the roster fit is weak');const verdict=score>=.35?'ACCEPT':'DECLINE';let why=verdict==='ACCEPT'?'The projected production, control and fit justify the outgoing cost.':'The return does not clear this club’s value threshold once production, control and contract cost are considered.';if(net<-.8&&verdict==='ACCEPT')why='The club is sacrificing near-term wins, but the incoming control, salary value or roster fit makes the longer-term exchange worthwhile.';if(net>.8&&verdict==='DECLINE')why='The club would gain near-term production, but the outgoing player package is too valuable relative to the return.';return {verdict,summary:team+' '+parts.join('; ')+'. '+why,war:net,surplus,score};}
+function render(){try{$('error').textContent='';const a=$( 'teamA').value.trim()||'Team A',b=$('teamB').value.trim()||'Team B';const sentA=parsePlayers('giveA'),sentB=parsePlayers('giveB');const needA=+$('needA').value,needB=+$('needB').value;const winsA=+$('winsA').value,winsB=+$('winsB').value;if(!Number.isFinite(winsA)||!Number.isFinite(winsB)||winsA<0||winsA>162||winsB<0||winsB>162)throw Error('Enter projected wins between 0 and 162.');if(needA<.7||needA>1.3||needB<.7||needB>1.3)throw Error('Need / fit must be between 0.7 and 1.3.');
+const receivedA=sentB,receivedB=sentA;const netA=teamWar(receivedA)-teamWar(sentA),netB=-netA;const valA=teamValue(receivedA,needA)-teamValue(sentA,needA)+(money(sentA)-money(receivedA))/8;const valB=teamValue(receivedB,needB)-teamValue(sentB,needB)+(money(sentB)-money(receivedB))/8;const rA=explain(a,receivedA,sentA,needA,netA,valA),rB=explain(b,receivedB,sentB,needB,netB,valB);
+const recA=Math.max(0,Math.min(162,winsA+netA)),recB=Math.max(0,Math.min(162,winsB+netB));
+function card(name,before,after,net,r){return '<article class="teamresult"><div class="small">'+name+'</div><div class="record">'+after.toFixed(1)+' wins</div><div class="delta '+(net>=0?'positive':'negative')+'">'+(net>=0?'+':'')+net.toFixed(1)+' wins vs. baseline</div><div class="metricrow"><span>Projected record before</span><strong>'+before.toFixed(1)+'–'+(162-before).toFixed(1)+'</strong></div><div class="metricrow"><span>Projected record after</span><strong>'+after.toFixed(1)+'–'+(162-after).toFixed(1)+'</strong></div><div class="verdict '+(r.verdict==='ACCEPT'?'accept':'decline')+'">'+r.verdict+'</div><p class="reason">'+r.summary+'</p></article>';}
+$('cards').innerHTML=card(a,winsA,recA,netA,rA)+card(b,winsB,recB,netB,rB);
+$('reasoning').innerHTML='<article class="teamresult"><h3>'+a+'</h3><p class="reason">'+rA.summary+'</p><div class="metricrow"><span>Net WAR</span><strong>'+netA.toFixed(2)+'</strong></div><div class="metricrow"><span>Value score change</span><strong>'+rA.score.toFixed(2)+'</strong></div><div class="metricrow"><span>Net salary acquired</span><strong>$'+(money(receivedA)-money(sentA)).toFixed(1)+'M</strong></div></article><article class="teamresult"><h3>'+b+'</h3><p class="reason">'+rB.summary+'</p><div class="metricrow"><span>Net WAR</span><strong>'+netB.toFixed(2)+'</strong></div><div class="metricrow"><span>Value score change</span><strong>'+rB.score.toFixed(2)+'</strong></div><div class="metricrow"><span>Net salary acquired</span><strong>$'+(money(receivedB)-money(sentB)).toFixed(1)+'M</strong></div></article>';
+$('results').classList.add('show');$('results').scrollIntoView({behavior:'smooth',block:'start'});
+}catch(e){$('error').textContent=e.message;}}
+$('run').addEventListener('click',render);
+$('example').addEventListener('click',()=>{$('teamA').value='Milwaukee Brewers';$('winsA').value=84;$('needA').value=1.05;$('giveA').value=JSON.stringify([{name:'Veteran outfielder',war:2.5,age:28,salary:12,control:2,position:'OF'}],null,2);$('teamB').value='Chicago Cubs';$('winsB').value=82;$('needB').value=1.1;$('giveB').value=JSON.stringify([{name:'Young starting pitcher',war:2.1,age:24,salary:1.2,control:5,position:'SP'},{name:'Top prospect',war:1,age:20,salary:.1,control:6,position:'SS'}],null,2);$('results').classList.remove('show');$('error').textContent='Example loaded. Select Evaluate trade.';});
+</script></body></html>

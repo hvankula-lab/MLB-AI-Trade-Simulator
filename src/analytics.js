@@ -4,8 +4,8 @@ export const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
 export const sum=(xs,fn=x=>x)=>xs.reduce((a,x)=>a+fn(x),0);
 export const average=xs=>xs.length?sum(xs)/xs.length:0;
 export const ageMultiplier=(age,role="hitter")=>{
-  const peak=role==="pitcher"?27:28, decline=role==="pitcher"?.19:.16;
-  return age<peak?1+Math.min(.18,(peak-age)*.035):Math.max(.55,1-(age-peak)*decline/100);
+  const peak=role==="pitcher"?27:28, decline=role==="pitcher"?.022:.018;
+  return age<peak?1+Math.min(.18,(peak-age)*.035):Math.max(.55,1-(age-peak)*decline);
 };
 export function regressTalent(rateWar,{sample=1,role="hitter",prior}={}){
   const leaguePrior=prior??(role==="pitcher"?1.8:2.0);

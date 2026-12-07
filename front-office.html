@@ -32,9 +32,44 @@ function updateTradeHeader(){for(const side of ["A","B"]){const t=teamMeta(side)
 function renderPackage(side){const el=$("package"+side);el.innerHTML=Array.from({length:6},(_,i)=>{const p=packages[side][i];return p?'<div class="trade-slot filled"><div><span class="player-name">'+esc(p.name)+'</span><small>'+esc(p.position)+' · '+Number(p.war||0).toFixed(1)+' WAR · Age '+esc(p.age)+'</small></div><button class="remove-slot" data-remove="'+i+'" title="Remove">×</button></div>':'<button class="trade-slot empty" data-empty="'+i+'">＋ ADD PLAYER OR DRAFT PICK</button>';}).join("");el.querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>{packages[side].splice(+b.dataset.remove,1);renderPackage(side);});el.querySelectorAll("[data-empty]").forEach(b=>b.onclick=()=>openTeamPicker(side));updateTradeHeader();}
 function openTeamPicker(side){pickerSide=side;$("pickerTitle").textContent="Choose "+(side==="A"?"Team A":"Team B");$("pickerSubtitle").textContent="Choose a club, then click any roster player to add them to the trade."; $("teamPicker").hidden=false;renderTeamList();loadPickerRoster(Number($("team"+side).value));}
 function renderTeamList(){const current=Number($("team"+pickerSide).value);$("teamList").innerHTML=teams.map(([abbr,id])=>'<button class="team-choice '+(Number(id)===current?"active":"")+'" data-id="'+id+'"><span class="club-mark">'+esc(abbr)+'</span><b>'+esc(abbr)+'</b></button>').join("");$("teamList").querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>{const id=Number(b.dataset.id);$("team"+pickerSide).value=String(id);updateTradeHeader();renderTeamList();loadPickerRoster(id);});}
-async function loadPickerRoster(teamId){const t=teams.find(x=>Number(x[1])===teamId);$("rosterTitle").textContent=(t?.[0]||"MLB")+" roster";$("pickerRoster").innerHTML='<div class="picker-loading">Loading roster…</div>';try{let data;try{data=await api("https://statsapi.mlb.com/api/v1/teams/"+teamId+"/roster?rosterType=active&season="+MLB_SEASON);}catch(e){data=await api("https://statsapi.mlb.com/api/v1/teams/"+teamId+"/roster?rosterType=40Man&season="+MLB_SEASON);}selectedRoster=(data.roster||[]).map(x=>({person:x.person,position:x.position?.abbreviation||"UTIL",positionName:x.position?.name||"Player",status:x.status?.description||"Rostered"}));renderPickerRoster();}catch(e){$("pickerRoster").innerHTML='<div class="note">'+esc(e.message)+'</div>';}}
-function renderPickerRoster(){const q=$("rosterSearch").value.trim().toLowerCase(),rows=selectedRoster.filter(x=>!q||[x.person.fullName,x.position,x.positionName].some(v=>String(v||"").toLowerCase().includes(q)));$("pickerRoster").innerHTML=rows.length?rows.map(x=>{const p=x.person,added=packages[pickerSide].some(y=>Number(y.id)===Number(p.id));return '<div class="roster-player"><div><b>'+esc(p.fullName)+'</b><small>'+esc(x.status)+' · Age '+esc(p.currentAge||"—")+'</small></div><span class="pos">'+esc(x.positionName)+' ('+esc(x.position)+')</span><button class="btn '+(added?"added":"")+'" data-add-roster="'+p.id+'" '+(added?"disabled":"")+'>'+(added?"Added":"＋ Add")+'</button></div>';}).join(""):'<div class="picker-loading">No matching players.</div>';$("pickerRoster").querySelectorAll("[data-add-roster]").forEach(b=>b.onclick=()=>addRosterPlayer(Number(b.dataset.addRoster)));}
-async function addRosterPlayer(id){if(packages[pickerSide].length>=6){$("tradeStatus").textContent="That side has six slots. Remove a player first.";return;}const row=selectedRoster.find(x=>Number(x.person.id)===id);if(!row)return;const p=row.person;let stats={war:0,rateWAR:0,sample:.25,role:["P","SP","RP"].includes(row.position)?"pitcher":"hitter",position:row.position,age:p.currentAge||27};try{stats=databaseProfile(p,await statsFor(p));}catch(e){}pool.set(id,{id,name:p.fullName,...stats});packages[pickerSide].push({...pool.get(id),salary:Math.max(0,Number(stats.salary)||0),control:Math.max(0,Number(stats.control)||0),salaryUnknown:!stats.salary,controlUnknown:!stats.control,injuryAbsence:.12,teamId:Number($("team"+pickerSide).value)});renderPackage(pickerSide);renderPickerRoster();$("tradeStatus").textContent=p.fullName+" added to the trade.";}
+async function loadPickerRoster(teamId){
+ const t=teams.find(x=>Number(x[1])===teamId);
+ $("rosterTitle").textContent=(fullTeamNames[teamId]||t?.[0]||"MLB")+" roster";
+ $("pickerRoster").innerHTML='<div class="picker-loading">Loading roster…</div>';
+ try{
+  let data=await api("https://statsapi.mlb.com/api/v1/teams/"+teamId+"/roster?rosterType=active&season="+MLB_SEASON);
+  if(!data.roster?.length)data=await api("https://statsapi.mlb.com/api/v1/teams/"+teamId+"/roster?rosterType=40Man&season="+MLB_SEASON);
+  selectedRoster=(data.roster||[]).map(x=>({person:x.person,position:x.position?.abbreviation||"UTIL",positionName:x.position?.name||"Player",status:x.status?.description||"Rostered"}));
+  if(!selectedRoster.length)throw new Error("No roster players were returned for this team. Try again or use the player search tab.");
+  $("rosterSearch").value="";
+  renderPickerRoster();
+ }catch(e){$("pickerRoster").innerHTML='<div class="note">'+esc(e.message)+'</div>';}
+}
+function renderPickerRoster(){
+ const q=$("rosterSearch").value.trim().toLowerCase();
+ const rows=selectedRoster.filter(x=>!q||[x.person.fullName,x.position,x.positionName].some(v=>String(v||"").toLowerCase().includes(q)));
+ $("pickerRoster").innerHTML=rows.length?rows.map(x=>{
+  const p=x.person,added=packages[pickerSide].some(y=>Number(y.id)===Number(p.id));
+  return '<div class="roster-player '+(added?"selected":"")+'" data-player-row="'+p.id+'" role="button" tabindex="0" style="cursor:pointer"><div><b>'+esc(p.fullName)+'</b><small>'+esc(x.status)+' · Age '+esc(p.currentAge||"—")+'</small></div><span class="pos">'+esc(x.positionName)+' ('+esc(x.position)+')</span><button class="btn '+(added?"added":"")+'" data-add-roster="'+p.id+'" '+(added?"disabled":"")+'>'+(added?"✓ Added":"＋ Add player")+'</button></div>';
+ }).join(""):'<div class="picker-loading">No matching players.</div>';
+ $("pickerRoster").querySelectorAll("[data-add-roster]").forEach(b=>b.onclick=e=>{e.stopPropagation();addRosterPlayer(Number(b.dataset.addRoster));});
+ $("pickerRoster").querySelectorAll("[data-player-row]").forEach(row=>{
+  const add=()=>addRosterPlayer(Number(row.dataset.playerRow));
+  row.onclick=e=>{if(!e.target.closest("button"))add();};
+  row.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();add();}};
+ });
+}
+async function addRosterPlayer(id){
+ if(packages[pickerSide].length>=6){$("tradeStatus").textContent="That side has six slots. Remove a player first.";return;}
+ if(packages[pickerSide].some(x=>Number(x.id)===id))return;
+ const row=selectedRoster.find(x=>Number(x.person.id)===id);if(!row)return;
+ const p=row.person;
+ let stats={war:0,rateWAR:0,sample:.25,role:["P","SP","RP"].includes(row.position)?"pitcher":"hitter",position:row.position,age:p.currentAge||27};
+ try{stats=databaseProfile(p,await statsFor(p));}catch(e){}
+ const player={id,name:p.fullName,...stats,salary:Math.max(0,Number(stats.salary)||0),control:Math.max(0,Number(stats.control)||0),salaryUnknown:!stats.salary,controlUnknown:!stats.control,injuryAbsence:.12,teamId:Number($("team"+pickerSide).value)};
+ pool.set(id,player);packages[pickerSide].push(player);renderPackage(pickerSide);renderPickerRoster();
+ $("tradeStatus").textContent=p.fullName+" added to Team "+pickerSide+".";
+}
 
 let teams=[["ARI",109],["ATL",144],["BAL",110],["BOS",111],["CHC",112],["CWS",145],["CIN",113],["CLE",114],["COL",115],["DET",116],["HOU",117],["KC",118],["LAA",108],["LAD",119],["MIA",146],["MIL",158],["MIN",142],["NYM",121],["NYY",147],["ATH",133],["PHI",143],["PIT",134],["SD",135],["SF",137],["SEA",136],["STL",138],["TB",139],["TEX",140],["TOR",141],["WSH",120]];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));

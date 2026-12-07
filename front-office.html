@@ -26,6 +26,10 @@ import {projectPlayer,prospectOutcomes,valueProspect,evaluateTrade,simulateSeaso
 import {mlbGet,getTeams,MLB_SEASON} from './src/mlb-api.js';
 const $=id=>document.getElementById(id), pool=new Map(), packages={A:[],B:[]};
 let localDb=null;
+// Shared MLB baseline state must exist before the first dashboard render.
+const BASELINE_SEASON=new Date().getFullYear()-1;
+let loadedBaselineSeason=BASELINE_SEASON;
+let standingsById={};
 let pickerSide="A",selectedRoster=[],fullTeamNames={158:"Milwaukee Brewers",112:"Chicago Cubs"};
 function teamMeta(side){const id=Number($("team"+side).value),t=teams.find(x=>Number(x[1])===id);return {id,abbr:t?.[0]||"MLB",name:fullTeamNames[id]||$("team"+side).selectedOptions[0]?.text||"Select team"};}
 function updateTradeHeader(){for(const side of ["A","B"]){const t=teamMeta(side),mark=$("mark"+side),logo=$("logo"+side);if(mark&&logo){logo.src="https://www.mlbstatic.com/team-logos/"+t.id+".svg";logo.alt=t.name+" logo";}const teamName=$("teamName"+side);if(teamName)teamName.textContent=t.name;$("slotTeam"+side).textContent=t.abbr;$("count"+side).textContent=packages[side].length+" players";const rec=standingsById?.[t.id];const recordEl=$("record"+side);if(recordEl)recordEl.textContent=rec?rec.wins+"–"+rec.losses+" ("+rec.winningPercentage+")":"No record loaded";if(rec){$("wins"+side).value=rec.wins;$("baselineSource").textContent="Baseline records loaded from MLB Stats API · "+BASELINE_SEASON+" regular season. Select another team to load its record, or edit the wins inputs to override."; }}}

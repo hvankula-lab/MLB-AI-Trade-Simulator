@@ -1,6 +1,11 @@
 name: Build MLB Player Database
 
 on:
+  push:
+    branches: ["main"]
+    paths:
+      - "build_mlb_database.py"
+      - ".github/workflows/build-database.yml"
   workflow_dispatch:
   schedule:
     - cron: "0 10 * * 0"

@@ -59,3 +59,5 @@ Serve the repository directory with any static HTTP server (ES modules require H
 - MLB Stats API: `https://statsapi.mlb.com/api/`
 
 Respect upstream service terms and rate limits. If an endpoint is unavailable, the interface should report the failure rather than invent data.
+
+<!-- Fresh Pages deployment trigger after duplicate-artifact retry. -->

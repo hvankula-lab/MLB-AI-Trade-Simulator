@@ -14,6 +14,15 @@ When GitHub Pages is enabled for the repository (Deploy from GitHub Actions), th
 
 The repository includes a GitHub Actions Pages workflow under `.github/workflows/pages.yml`. In GitHub, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source if it is not already enabled.
 
+## Player database pipeline
+
+- Builder: `build_mlb_database.py`
+- Generated database: `data/mlb_db/mlb_database.json` plus per-table CSV files
+- GitHub Actions workflow: `.github/workflows/build-database.yml`
+- Runs weekly on Sunday and can be started manually from **Actions → Build MLB Player Database → Run workflow**. It also runs when the builder or workflow changes.
+- The front-office **Player database** tab can load the generated JSON, search player profiles, and use available database WAR/contract/trade-value fields when adding searched players to a trade.
+- The builder currently starts from MLB 40-man rosters. It does not automatically include every minor-league player; prospect rows and contract information require verified input CSVs in `inputs/`.
+
 ## Features in this build
 
 - MLB Stats API player lookup and current-season player stats where available

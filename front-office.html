@@ -42,7 +42,18 @@ async function api(url){try{const data=await mlbGet(url);status("Connected · ML
 function teamSelects(){for(const side of ["A","B"]){$( "team"+side).innerHTML=teams.map(([abbr,id])=>'<option value="'+id+'">'+abbr+'</option>').join("");$("team"+side).value=side==="A"?"158":"112";}}
 function status(s){$("apiStatus").textContent=s;}
 function teamNeeds(side){const get=id=>+$( "need"+side+"_"+id).value;return {SP:get("SP"),OF:get("OF"),IF:get("IF"),default:1,scarcity:{}};}
-function renderPackage(side){const el=$("package"+side);el.innerHTML=packages[side].length?packages[side].map((p,i)=>'<div class="lineitem"><span><b>'+esc(p.name)+'</b><small class="muted"> · '+p.position+' · '+p.war.toFixed(1)+' WAR · $'+p.salary.toFixed(1)+'M · '+p.control+' years</small></span><button class="btn" data-remove="'+i+'" data-side="'+side+'">Remove</button></div>').join(""):"<span class='muted'>No players added.</span>";el.querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>{packages[b.dataset.side].splice(+b.dataset.remove,1);renderPackage(b.dataset.side);});}
+function renderPackage(side){
+ const el=$("package"+side);
+ el.innerHTML=Array.from({length:6},(_,i)=>{
+  const p=packages[side][i];
+  return p
+   ? '<div class="trade-slot filled"><div><span class="player-name">'+esc(p.name)+'</span><small>'+esc(p.position)+' · '+Number(p.war||0).toFixed(1)+' WAR · Age '+esc(p.age)+(p.salaryUnknown?' · Contract unknown':'')+'</small></div><button class="remove-slot" data-remove="'+i+'" title="Remove">×</button></div>'
+   : '<button class="trade-slot empty" data-empty="'+i+'">＋ ADD PLAYER OR DRAFT PICK</button>';
+ }).join("");
+ el.querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>{packages[side].splice(+b.dataset.remove,1);renderPackage(side);});
+ el.querySelectorAll("[data-empty]").forEach(b=>b.onclick=()=>openTeamPicker(side));
+ updateTradeHeader();
+}
 async function statsFor(person){const id=person.id;const [h,p]=await Promise.all([api('https://statsapi.mlb.com/api/v1/people/'+id+'/stats?stats=yearByYear&group=hitting&season='+MLB_SEASON).catch(()=>null),api('https://statsapi.mlb.com/api/v1/people/'+id+'/stats?stats=yearByYear&group=pitching&season='+MLB_SEASON).catch(()=>null)]);const hs=h?.stats?.[0]?.splits?.find(x=>String(x.season)===String(MLB_SEASON))?.stat,ps=p?.stats?.[0]?.splits?.find(x=>String(x.season)===String(MLB_SEASON))?.stat;let war=0,role="hitter",sample=.3,position=person.primaryPosition?.abbreviation||"UTIL";if(hs){const pa=+(hs.plateAppearances||0),ops=+(hs.obp||0)+ +(hs.slugging||0);war=clamp((ops-.72)*8*(pa/600)+1.2,-.5,7);sample=clamp(pa/450,0,1);}else if(ps){role="pitcher";const ip=parseFloat(ps.inningsPitched||0),era=+(ps.era||4.3);war=clamp((4.3-era)*1.45*(ip/150)+1,-.5,7);sample=clamp(ip/150,0,1);}return {war,rateWAR:sample?war/Math.max(sample,.25):war,sample,role,position,age:person.currentAge||27};}
 function databaseProfile(person,stats){
   if(!localDb?.tables)return {...stats};

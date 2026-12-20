@@ -761,7 +761,6 @@ mlb_id,full_name,record_type,projected_war_controlled_years_median,dollar_value_
 687605,Andrew Pinckney,model_estimate,,,,,,1.0,1.0,,,needs projected WAR and control_through_season (inputs/contracts.csv)
 687627,Kody Huff,model_estimate,,,,,,1.0,1.0,,,needs projected WAR and control_through_season (inputs/contracts.csv)
 687637,Dylan Beavers,model_estimate,,,,,,1.0,1.0,,,needs projected WAR and control_through_season (inputs/contracts.csv)
-687721,Cameron Weston,model_estimate,,,,,,1.0,1.0,,,needs projected WAR and control_through_season (inputs/contracts.csv)
 687726,Cameron Wagoner,model_estimate,,,,,,1.0,1.0,,,needs projected WAR and control_through_season (inputs/contracts.csv)
 687749,Jase Bowen,model_estimate,,,,,,1.0,1.0,,,needs projected WAR and control_through_season (inputs/contracts.csv)
 687783,Matthew Wood,model_estimate,,,,,,1.0,1.0,,,needs projected WAR and control_through_season (inputs/contracts.csv)

@@ -10,8 +10,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 506433,2024-08-23,2024-09-04,12,San Diego Padres placed RHP Yu Darvish on the 15-day injured list. Left groin strain.,official,matched
 506433,2025-03-27,,,"San Diego Padres placed RHP Yu Darvish on the 15-day injured list retroactive to March 24, 2025. Right elbow inflammation.",official,unmatched_or_ongoing
 506433,2025-06-16,2025-07-07,21,San Diego Padres placed RHP Yu Darvish on the 60-day injured list. Right elbow inflammation.,official,matched
-514888,2022-04-20,2022-05-02,12,"Houston Astros placed 2B Jose Altuve on the 10-day injured list retroactive to April 19, 2022. Left hamstring strain.",official,matched
-514888,2022-05-02,2023-05-19,382,Houston Astros placed 2B Jose Altuve on the 10-day injured list. Right thumb fracture.,official,matched
+514888,2022-04-20,,,"Houston Astros placed 2B Jose Altuve on the 10-day injured list retroactive to April 19, 2022. Left hamstring strain.",official,unmatched_or_ongoing
+514888,2022-05-02,2022-05-02,0,Houston Astros placed 2B Jose Altuve on the 10-day injured list. Right thumb fracture.,official,matched
 514888,2023-07-06,2023-07-26,20,"Houston Astros placed 2B Jose Altuve on the 10-day injured list retroactive to July 4, 2023. Left oblique discomfort.",official,matched
 514888,2026-05-18,2026-06-05,18,"Houston Astros placed 2B Jose Altuve on the 10-day injured list retroactive to May 17, 2026. Left oblique strain.",official,matched
 518692,2025-04-03,2025-04-11,8,"Los Angeles Dodgers placed 1B Freddie Freeman on the 10-day injured list retroactive to March 31, 2025. Right ankle sprain.",official,matched
@@ -170,8 +170,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 593974,2022-09-22,2022-10-06,14,"New York Yankees placed LHP Wandy Peralta on the 15-day injured list retroactive to September 19, 2022. Left thoracic spine tightness.",official,matched
 593974,2023-09-22,2023-10-02,10,"New York Yankees placed LHP Wandy Peralta on the 15-day injured list retroactive to September 19, 2023. Right triceps strain.",official,matched
 593974,2024-07-12,2024-09-01,51,"San Diego Padres placed LHP Wandy Peralta on the 15-day injured list retroactive to July 10, 2024. Left aductor strain.",official,matched
-594027,2026-09-01,,,Boston Red Sox placed RHP Tyron Guerrero on the 15-day injured list. Right shoulder inflammation.,official,unmatched_or_ongoing
-594027,2026-09-20,2026-09-20,0,Boston Red Sox placed RHP Tyron Guerrero on the 15-day injured list. Right shoulder strain.,official,matched
+594027,2026-09-01,2026-09-20,19,Boston Red Sox placed RHP Tyron Guerrero on the 15-day injured list. Right shoulder inflammation.,official,matched
+594027,2026-09-20,,,Boston Red Sox placed RHP Tyron Guerrero on the 15-day injured list. Right shoulder strain.,official,unmatched_or_ongoing
 594027,2026-09-27,2026-09-28,1,"Boston Red Sox placed RHP Tyron Guerrero on the 15-day injured list retroactive to September 24, 2026. Right shoulder strain.",official,matched
 594798,2022-04-07,2022-08-02,117,New York Mets placed RHP Jacob deGrom on the 10-day injured list. Stress reaction on his right scapula.,official,matched
 594798,2023-04-29,2023-11-06,191,Texas Rangers placed RHP Jacob deGrom on the 15-day injured list. Right elbow inflammation.,official,matched
@@ -185,8 +185,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 595879,2026-04-29,2026-07-28,90,Detroit Tigers placed SS Javier Báez on the 10-day injured list. Right ankle sprain.,official,matched
 596019,2026-04-23,2026-06-24,62,New York Mets placed SS Francisco Lindor on the 10-day injured list. Left calf strain.,official,matched
 596115,2022-07-16,2022-08-27,42,"Boston Red Sox placed 2B Trevor Story on the 10-day injured list retroactive to July 13, 2022. Right hand contusion.",official,matched
-596115,2022-09-22,,,"Boston Red Sox placed 2B Trevor Story on the 10-day injured list retroactive to September 19, 2022. Left heel contusion.",official,unmatched_or_ongoing
-596115,2022-10-06,2022-10-06,0,Boston Red Sox placed 2B Trevor Story on the 60-day injured list. Right elbow ulnar collateral ligament repair.,official,matched
+596115,2022-09-22,2022-10-06,14,"Boston Red Sox placed 2B Trevor Story on the 10-day injured list retroactive to September 19, 2022. Left heel contusion.",official,matched
+596115,2022-10-06,,,Boston Red Sox placed 2B Trevor Story on the 60-day injured list. Right elbow ulnar collateral ligament repair.,official,unmatched_or_ongoing
 596115,2023-02-16,2023-08-08,173,Boston Red Sox placed 2B Trevor Story on the 60-day injured list. Right elbow ulnar collateral ligament repair.,official,matched
 596115,2024-04-06,2024-09-07,154,Boston Red Sox placed SS Trevor Story on the 10-day injured list. Left shoulder dislocation.,official,matched
 596115,2026-05-16,2026-08-30,106,"Boston Red Sox placed SS Trevor Story on the 10-day injured list retroactive to May 15, 2026. Sports hernia.",official,matched
@@ -285,8 +285,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 608379,2025-09-09,2025-09-16,7,"Kansas City Royals placed RHP Michael Wacha on the 7-day injured list retroactive to September 8, 2025. Concussion.",official,matched
 608718,2023-06-23,2023-07-19,26,Colorado Rockies placed LHP Brent Suter on the 15-day injured list. Left oblique strain.,official,matched
 608718,2024-07-20,2024-09-01,43,Cincinnati Reds placed LHP Brent Suter on the 15-day injured list. Partial tear of left Teras major muscle.,official,matched
-620443,2022-04-19,2022-04-25,6,Seattle Mariners placed C Luis Torrens on the 10-day injured list.,official,matched
-620443,2022-04-25,,,Seattle Mariners placed C Luis Torrens on the 10-day injured list. Left shoulder inflammation.,official,unmatched_or_ongoing
+620443,2022-04-19,,,Seattle Mariners placed C Luis Torrens on the 10-day injured list.,official,unmatched_or_ongoing
+620443,2022-04-25,2022-04-25,0,Seattle Mariners placed C Luis Torrens on the 10-day injured list. Left shoulder inflammation.,official,matched
 620443,2025-09-08,2025-09-17,9,"New York Mets placed C Luis Torrens on the 10-day injured list retroactive to September 7, 2025. Right forearm contusion.",official,matched
 621020,2023-07-08,2023-07-22,14,"Chicago Cubs placed SS Dansby Swanson on the 10-day injured list retroactive to July 6, 2023. Left heel contusion.",official,matched
 621020,2024-05-10,2024-05-20,10,"Chicago Cubs placed SS Dansby Swanson on the 10-day injured list retroactive to May 8, 2024. Right knee sprain.",official,matched
@@ -344,8 +344,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 622554,2023-06-17,2023-07-25,38,"Philadelphia Phillies placed RHP Seranthony Domínguez on the 15-day injured list retroactive to June 16, 2023. Left oblique strain.",official,matched
 622608,2022-05-17,,,Colorado Rockies placed RHP Antonio Senzatela on the 15-day injured list. Lower back strain.,official,unmatched_or_ongoing
 622608,2022-07-02,2022-07-22,20,Colorado Rockies placed RHP Antonio Senzatela on the 15-day injured list.,official,matched
-622608,2022-08-19,,,Colorado Rockies placed RHP Antonio Senzatela on the 15-day injured list. Left ACL tear.,official,unmatched_or_ongoing
-622608,2022-10-06,2022-10-06,0,Colorado Rockies placed RHP Antonio Senzatela on the 15-day injured list. Recovery from knee surgery.,official,matched
+622608,2022-08-19,2022-10-06,48,Colorado Rockies placed RHP Antonio Senzatela on the 15-day injured list. Left ACL tear.,official,matched
+622608,2022-10-06,2023-05-05,211,Colorado Rockies placed RHP Antonio Senzatela on the 15-day injured list. Recovery from knee surgery.,official,matched
 622608,2023-05-13,2023-11-02,173,"Colorado Rockies placed RHP Antonio Senzatela on the 15-day injured list retroactive to May 11, 2023. Right elbow strain.",official,matched
 622608,2024-02-28,2024-09-16,201,Colorado Rockies placed RHP Antonio Senzatela on the 60-day injured list.,official,matched
 622608,2025-08-02,2025-08-17,15,Colorado Rockies placed RHP Antonio Senzatela on the 15-day injured list. Right middle finger blister.,official,matched
@@ -354,8 +354,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 622663,2023-03-30,2023-05-21,52,"New York Yankees placed RHP Luis Severino on the 15-day injured list retroactive to March 27, 2023. Right lat strain.",official,matched
 622663,2023-09-09,2023-10-02,23,New York Yankees placed RHP Luis Severino on the 15-day injured list. Left upper body injury.,official,matched
 622663,2025-08-09,2025-09-01,23,"Athletics placed RHP Luis Severino on the 15-day injured list retroactive to August 6, 2025. Left oblique strain.",official,matched
-622663,2026-05-30,,,Athletics placed RHP Luis Severino on the 15-day injured list. Right should strain.,official,unmatched_or_ongoing
-622663,2026-05-30,2026-11-02,156,Athletics placed RHP Luis Severino on the 15-day injured list. Right arm discomfort.,official,matched
+622663,2026-05-30,,,Athletics placed RHP Luis Severino on the 15-day injured list. Right arm discomfort.,official,unmatched_or_ongoing
+622663,2026-05-30,2026-11-02,156,Athletics placed RHP Luis Severino on the 15-day injured list. Right should strain.,official,matched
 623168,2022-08-04,2022-08-17,13,Pittsburgh Pirates placed C Tyler Heineman on the 10-day injured list. Right groin strain.,official,matched
 623168,2024-04-23,2024-05-18,25,"Boston Red Sox placed C Tyler Heineman on the 10-day injured list retroactive to April 22, 2024. Right hamstring train.",official,matched
 623168,2025-05-25,2025-06-03,9,"Toronto Blue Jays placed C Tyler Heineman on the 7-day injured list retroactive to May 23, 2025. Concussion.",official,matched
@@ -467,8 +467,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 642207,2026-08-10,2026-09-22,43,"New York Mets placed RHP Devin Williams on the 15-day injured list retroactive to August 8, 2026. Right shoulder strain.",official,matched
 642232,2022-04-11,,,"Tampa Bay Rays placed LHP Ryan Yarbrough on the 10-day injured list retroactive to April 8, 2022. Left groin tightness.",official,unmatched_or_ongoing
 642232,2022-09-23,2022-10-06,13,Tampa Bay Rays placed LHP Ryan Yarbrough on the 15-day injured list. Right oblique strain.,official,matched
-642232,2023-05-08,2023-07-09,62,Kansas City Royals placed LHP Ryan Yarbrough on the 15-day injured list. Head fractures.,official,matched
-642232,2023-07-09,,,Kansas City Royals placed LHP Ryan Yarbrough on the 60-day injured list. Head fractures.,official,unmatched_or_ongoing
+642232,2023-05-08,,,Kansas City Royals placed LHP Ryan Yarbrough on the 15-day injured list. Head fractures.,official,unmatched_or_ongoing
+642232,2023-07-09,2023-07-09,0,Kansas City Royals placed LHP Ryan Yarbrough on the 60-day injured list. Head fractures.,official,matched
 642232,2025-06-22,2025-09-01,71,"New York Yankees placed LHP Ryan Yarbrough on the 15-day injured list retroactive to June 20, 2025. Right oblique strain.",official,matched
 642350,2023-04-08,2023-04-25,17,Tampa Bay Rays placed CF Jose Siri on the 10-day injured list. Right hamstring strain.,official,matched
 642350,2023-09-12,2023-10-02,20,Tampa Bay Rays placed CF Jose Siri on the 10-day injured list. Right hand fracture.,official,matched
@@ -484,8 +484,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 642585,2022-10-03,2022-10-06,3,"Baltimore Orioles placed RHP Felix Bautista on the 15-day injured list retroactive to October 1, 2022. Left knee discomfort.",official,matched
 642585,2023-08-26,2023-10-02,37,Baltimore Orioles placed RHP Félix Bautista on the 15-day injured list. Right UCL injury.,official,matched
 642585,2024-02-14,2024-11-04,264,Baltimore Orioles placed RHP Félix Bautista on the 60-day injured list. Right UCL injury.,official,matched
-642585,2025-07-24,,,"Baltimore Orioles placed RHP Félix Bautista on the 15-day injured list retroactive to July 21, 2025. Right shoulder discomfort.",official,unmatched_or_ongoing
-642585,2025-11-06,2025-11-06,0,Baltimore Orioles placed RHP Félix Bautista on the 60-day injured list. Right Shoulder Surgery.,official,matched
+642585,2025-07-24,2025-11-06,105,"Baltimore Orioles placed RHP Félix Bautista on the 15-day injured list retroactive to July 21, 2025. Right shoulder discomfort.",official,matched
+642585,2025-11-06,,,Baltimore Orioles placed RHP Félix Bautista on the 60-day injured list. Right Shoulder Surgery.,official,unmatched_or_ongoing
 642585,2026-02-20,2026-09-19,211,Baltimore Orioles placed RHP Félix Bautista on the 60-day injured list. Right shoulder surgery.,official,matched
 642715,2022-05-18,2022-06-08,21,"Milwaukee Brewers placed SS Willy Adames on the 10-day injured list retroactive to May 16, 2022. High left ankle sprain.",official,matched
 642715,2023-05-27,,,Milwaukee Brewers placed SS Willy Adames on the 7-day injured list. Concussion.,official,unmatched_or_ongoing
@@ -511,11 +511,12 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 645277,2023-08-15,2023-08-28,13,"Atlanta Braves placed 2B Ozzie Albies on the 10-day injured list retroactive to August 14, 2023. Strained left hamstring.",official,matched
 645277,2024-04-16,2024-04-26,10,Atlanta Braves placed 2B Ozzie Albies on the 10-day injured list. Right great toe fracture.,official,matched
 645277,2024-07-22,2024-09-20,60,Atlanta Braves placed 2B Ozzie Albies on the 10-day injured list. Fractured left wrist.,official,matched
-645277,2025-09-23,,,Atlanta Braves placed 2B Ozzie Albies on the 10-day injured list. Fractured left hamate.,official,unmatched_or_ongoing
-645277,2025-09-23,2025-09-29,6,Atlanta Braves placed 2B Ozzie Albies on the 10-day injured list. Fractured left hammate.,official,matched
+645277,2025-09-23,,,Atlanta Braves placed 2B Ozzie Albies on the 10-day injured list. Fractured left hammate.,official,unmatched_or_ongoing
+645277,2025-09-23,2025-09-29,6,Atlanta Braves placed 2B Ozzie Albies on the 10-day injured list. Fractured left hamate.,official,matched
 646240,2022-07-23,2022-08-02,10,Boston Red Sox placed 3B Rafael Devers on the 10-day injured list. Right hamstring inflammation.,official,matched
 646240,2024-09-21,2024-10-01,10,Boston Red Sox placed 3B Rafael Devers on the 10-day injured list. Left shoulder inflammation.,official,matched
-646240,2026-04-16,2026-11-02,200,San Francisco Giants placed 1B Rafael Devers on the 60-day injured list. Core muscle injury.,official,matched
+646240,2026-04-16,,,San Francisco Giants placed 1B Rafael Devers on the 60-day injured list. Core muscle injury.,official,unmatched_or_ongoing
+646240,2026-09-13,2026-11-02,50,San Francisco Giants placed 1B Rafael Devers on the 60-day injured list. Core muscle injury.,official,matched
 647304,2022-04-04,,,Cleveland Guardians placed 1B Josh Naylor on the 10-day injured list. Recovery from fractured right ankle.,official,unmatched_or_ongoing
 647304,2022-05-13,,,"Cleveland Guardians placed 1B Josh Naylor on the 10-day injured list retroactive to May 12, 2022.",official,unmatched_or_ongoing
 647304,2022-05-13,2022-05-20,7,"Cleveland Guardians placed 1B Josh Naylor on the 10-day injured list retroactive to May 12, 2022.",official,matched
@@ -590,8 +591,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 656546,2022-07-24,2022-11-08,107,Cincinnati Reds placed RHP Jeff Hoffman on the 15-day injured list. Right forearm stiffness.,official,matched
 656546,2026-09-23,,,Minnesota Twins placed RHP Jeff Hoffman on the 15-day injured list. Right forearm inflammation.,official,unmatched_or_ongoing
 656546,2026-09-26,2026-09-28,2,"Minnesota Twins placed RHP Jeff Hoffman on the 15-day injured list retroactive to September 23, 2026. Right forearm inflammation.",official,matched
-656550,2025-07-27,,,Atlanta Braves placed RHP Grant Holmes on the 60-day injured list.,official,unmatched_or_ongoing
-656550,2025-07-27,2025-11-06,102,Atlanta Braves placed RHP Grant Holmes on the 15-day injured list. Right elbow inflammation.,official,matched
+656550,2025-07-27,,,Atlanta Braves placed RHP Grant Holmes on the 15-day injured list. Right elbow inflammation.,official,unmatched_or_ongoing
+656550,2025-07-27,2025-11-06,102,Atlanta Braves placed RHP Grant Holmes on the 60-day injured list.,official,matched
 656557,2022-08-09,2022-11-10,93,"Boston Red Sox placed RHP Tanner Houck on the 15-day injured list retroactive to August 6, 2022. Lower back inflammation.",official,matched
 656557,2023-06-18,2023-08-22,65,"Boston Red Sox placed RHP Tanner Houck on the 15-day injured list retroactive to June 17, 2023. Facial fracture.",official,matched
 656557,2025-05-14,,,"Boston Red Sox placed RHP Tanner Houck on the 15-day injured list retroactive to May 13, 2025. Right flexor pronator strain.",official,unmatched_or_ongoing
@@ -619,8 +620,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 656775,2025-05-30,2025-06-10,11,"Baltimore Orioles placed CF Cedric Mullins on the 10-day injured list retroactive to May 29, 2025. Right hamstring strain.",official,matched
 656811,2026-05-17,2026-05-31,14,Pittsburgh Pirates placed RF Ryan O'Hearn on the 10-day injured list. Right quad muscle strain.,official,matched
 656811,2026-08-01,2026-09-11,41,Pittsburgh Pirates placed RF Ryan O'Hearn on the 10-day injured list. Left quad strain.,official,matched
-656849,2024-02-25,,,New York Mets placed LHP David Peterson on the 60-day injured list.,official,unmatched_or_ongoing
-656849,2024-02-25,2024-05-29,94,New York Mets placed LHP David Peterson on the 60-day injured list. Torn labrum in left hip.,official,matched
+656849,2024-02-25,,,New York Mets placed LHP David Peterson on the 60-day injured list. Torn labrum in left hip.,official,unmatched_or_ongoing
+656849,2024-02-25,2024-05-29,94,New York Mets placed LHP David Peterson on the 60-day injured list.,official,matched
 656876,2022-06-15,2022-07-02,17,"Tampa Bay Rays placed RHP Drew Rasmussen on the 15-day injured list retroactive to June 12, 2022. Left hamstring strain.",official,matched
 656876,2023-05-12,2023-11-06,178,Tampa Bay Rays placed RHP Drew Rasmussen on the 60-day injured list. Flexor strain.,official,matched
 656876,2024-02-21,2024-08-07,168,Tampa Bay Rays placed RHP Drew Rasmussen on the 60-day injured list. Recovery from right elbow surgery.,official,matched
@@ -668,8 +669,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 657746,2024-08-09,2024-11-04,87,"Minnesota Twins placed RHP Joe Ryan on the 15-day injured list retroactive to August 8, 2024. Right shoulder strain.",official,matched
 657746,2026-08-07,2026-09-07,31,"Minnesota Twins placed RHP Joe Ryan on the 15-day injured list retroactive to August 5, 2026. Left glute strain.",official,matched
 657757,2026-08-30,2026-09-26,27,San Diego Padres placed 1B Gavin Sheets on the 10-day injured list. Left foot sprain.,official,matched
-660271,2023-09-16,,,Los Angeles Angels placed RHP Shohei Ohtani on the 10-day injured list. Oblique.,official,unmatched_or_ongoing
-660271,2023-09-16,2023-10-02,16,Los Angeles Angels placed RHP Shohei Ohtani on the 15-day injured list. Oblique.,official,matched
+660271,2023-09-16,,,Los Angeles Angels placed RHP Shohei Ohtani on the 15-day injured list. Oblique.,official,unmatched_or_ongoing
+660271,2023-09-16,2023-10-02,16,Los Angeles Angels placed RHP Shohei Ohtani on the 10-day injured list. Oblique.,official,matched
 660271,2026-09-11,2026-09-23,12,"Los Angeles Dodgers placed TWP Shohei Ohtani on the 15-day injured list retroactive to September 8, 2026. Right biceps inflammation.",official,matched
 660670,2022-04-04,2022-04-28,24,Atlanta Braves placed LF Ronald Acuna Jr. on the 10-day injured list. Recovering from Right ACL Tear.,official,matched
 660670,2024-05-27,2024-11-04,161,Atlanta Braves placed LF Ronald Acuña Jr. on the 10-day injured list. Left ACL tear.,official,matched
@@ -926,8 +927,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 665833,2025-08-13,2025-08-26,13,Pittsburgh Pirates placed CF Oneil Cruz on the 7-day injured list. Concussion.,official,matched
 665833,2026-06-10,,,"Pittsburgh Pirates placed CF Oneil Cruz on the 10-day injured list retroactive to June 8, 2026. Left hand fourth and fifth metacarpal non-displaced fractures.",official,unmatched_or_ongoing
 665833,2026-07-18,2026-08-17,30,Pittsburgh Pirates transferred CF Oneil Cruz from the 10-day injured list to the 60-day injured list. Left hand fourth and fifth metacarpal non-displaced fractures.,official,matched
-665862,2022-06-29,,,Miami Marlins placed SS Jazz Chisholm Jr. on the 60-day injured list.,official,unmatched_or_ongoing
-665862,2022-06-29,2022-11-10,134,Miami Marlins placed SS Jazz Chisholm Jr. on the 10-day injured list. Right lower back strain.,official,matched
+665862,2022-06-29,,,Miami Marlins placed SS Jazz Chisholm Jr. on the 10-day injured list. Right lower back strain.,official,unmatched_or_ongoing
+665862,2022-06-29,2022-11-10,134,Miami Marlins placed SS Jazz Chisholm Jr. on the 60-day injured list.,official,matched
 665862,2023-05-16,2023-06-26,41,"Miami Marlins placed SS Jazz Chisholm Jr. on the 10-day injured list retroactive to May 14, 2023. Right turf toe.",official,matched
 665862,2023-07-03,2023-07-31,28,Miami Marlins placed SS Jazz Chisholm Jr. on the 10-day injured list. Left oblique strain.,official,matched
 665862,2024-08-14,2024-08-23,9,"New York Yankees placed 2B Jazz Chisholm Jr. on the 10-day injured list retroactive to August 13, 2024. Left elbow sprain.",official,matched
@@ -964,8 +965,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 666152,2024-08-29,2024-10-01,33,Boston Red Sox placed SS David Hamilton on the 10-day injured list. Left index finger fracture.,official,matched
 666152,2026-07-07,2026-07-24,17,Milwaukee Brewers placed 3B David Hamilton on the 10-day injured list. Strained left hamstring.,official,matched
 666157,2022-04-28,,,"Cincinnati Reds placed LHP Nick Lodolo on the 10-day injured list retroactive to April 25, 2022. Lower right back strain.",official,unmatched_or_ongoing
-666157,2022-06-21,2022-07-05,14,Cincinnati Reds placed LHP Nick Lodolo on the 60-day injured list. Lower right back strain.,official,matched
-666157,2022-07-05,2023-11-06,489,Cincinnati Reds placed LHP Nick Lodolo on the 15-day injured list. Left calf tendinitis.,official,matched
+666157,2022-06-21,,,Cincinnati Reds placed LHP Nick Lodolo on the 60-day injured list. Lower right back strain.,official,unmatched_or_ongoing
+666157,2022-07-05,2022-07-05,0,Cincinnati Reds placed LHP Nick Lodolo on the 15-day injured list. Left calf tendinitis.,official,matched
 666157,2024-03-27,2024-04-13,17,"Cincinnati Reds placed LHP Nick Lodolo on the 15-day injured list retroactive to March 25, 2024. Left calf tenosynovitis.",official,matched
 666157,2024-05-15,2024-05-27,12,"Cincinnati Reds placed LHP Nick Lodolo on the 15-day injured list retroactive to May 12, 2024. Left groin strain.",official,matched
 666157,2024-06-25,2024-07-09,14,"Cincinnati Reds placed LHP Nick Lodolo on the 15-day injured list retroactive to June 24, 2024. Left finger blister.",official,matched
@@ -1172,8 +1173,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 669372,2025-05-20,2025-06-16,27,Athletics placed RHP J.T. Ginn on the 15-day injured list. Right quadriceps strain.,official,matched
 669372,2026-07-22,2026-08-04,13,"Athletics placed RHP J.T. Ginn on the 15-day injured list retroactive to July 18, 2026. Right middle finger blister.",official,matched
 669372,2026-09-05,2026-11-02,58,Athletics placed RHP J.T. Ginn on the 15-day injured list. Right elbow impingement.,official,matched
-669373,2022-08-03,,,"Detroit Tigers placed LHP Tarik Skubal on the 15-day injured list retroactive to August 2, 2022. Left arm fatigue.",official,unmatched_or_ongoing
-669373,2022-11-10,2022-11-10,0,Detroit Tigers placed LHP Tarik Skubal on the 60-day injured list.,official,matched
+669373,2022-08-03,2022-11-10,99,"Detroit Tigers placed LHP Tarik Skubal on the 15-day injured list retroactive to August 2, 2022. Left arm fatigue.",official,matched
+669373,2022-11-10,2023-07-04,236,Detroit Tigers placed LHP Tarik Skubal on the 60-day injured list.,official,matched
 669373,2026-05-04,2026-06-13,40,"Detroit Tigers placed LHP Tarik Skubal on the 15-day injured list retroactive to May 1, 2026. Loose bodies in left elbow.",official,matched
 669387,2023-08-12,2023-09-01,20,"Pittsburgh Pirates placed RHP Carmen Mlodzinski on the 15-day injured list retroactive to August 10, 2023. Right elbow soreness.",official,matched
 669387,2024-03-25,,,Pittsburgh Pirates placed RHP Carmen Mlodzinski on the 15-day injured list.,official,unmatched_or_ongoing
@@ -1509,25 +1510,26 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 677960,2025-03-27,2025-05-14,48,"Miami Marlins placed LHP Ryan Weathers on the 15-day injured list retroactive to March 24, 2025. Left flexor muscle strain.",official,matched
 677960,2025-06-09,2025-09-11,94,Miami Marlins placed LHP Ryan Weathers on the 60-day injured list. Left lat strain.,official,matched
 677961,2026-08-07,2026-09-28,52,Seattle Mariners placed RHP Cole Wilcox on the 15-day injured list. Left oblique strain.,official,matched
-678009,2024-07-08,2024-08-03,26,Detroit Tigers placed OF Parker Meadows on the 10-day injured list. Right hamstring strain.,official,matched
-678009,2024-08-03,2025-06-02,303,Detroit Tigers placed CF Parker Meadows on the 60-day injured list. Right upper arm inflammation.,official,matched
-678009,2025-07-28,,,Detroit Tigers placed CF Parker Meadows on the 10-day injured list. Right quad strain.,official,unmatched_or_ongoing
-678009,2025-09-05,2025-09-05,0,Detroit Tigers placed CF Parker Meadows on the 10-day injured list. Left radius fracture.,official,matched
+678009,2024-07-08,,,Detroit Tigers placed OF Parker Meadows on the 10-day injured list. Right hamstring strain.,official,unmatched_or_ongoing
+678009,2024-08-03,2024-08-03,0,Detroit Tigers placed CF Parker Meadows on the 60-day injured list. Right upper arm inflammation.,official,matched
+678009,2025-07-28,2025-09-05,39,Detroit Tigers placed CF Parker Meadows on the 10-day injured list. Right quad strain.,official,matched
+678009,2025-09-05,,,Detroit Tigers placed CF Parker Meadows on the 10-day injured list. Left radius fracture.,official,unmatched_or_ongoing
 678009,2026-04-10,2026-11-02,206,Detroit Tigers placed CF Parker Meadows on the 10-day injured list. Left radius fracture.,official,matched
 678011,2026-03-25,2026-04-10,16,"Boston Red Sox placed 2B Anthony Seigler on the 10-day injured list retroactive to March 22, 2026. Left knee patellar tendinopathy.",official,matched
 678020,2025-08-03,2025-09-29,57,Colorado Rockies placed RHP Seth Halvorsen on the 15-day injured list. Right elbow strain.,official,matched
 678022,2025-08-22,2025-09-29,38,Athletics placed RHP Jack Perkins on the 15-day injured list. Strained right shoulder.,official,matched
 678024,2026-03-25,,,Chicago White Sox placed RHP Mike Vasil on the 15-day injured list. Tommy John surgery recovery.,official,unmatched_or_ongoing
 678024,2026-04-07,2026-10-29,205,Chicago White Sox placed RHP Mike Vasil on the 15-day injured list. Tommy John surgery recovery.,official,matched
-678246,2025-08-03,,,"Chicago White Sox placed 3B Miguel Vargas on the 10-day injured list retroactive to August 2, 2025. Left oblique strain.",official,unmatched_or_ongoing
-678246,2025-08-12,2025-08-12,0,Chicago White Sox placed 3B Miguel Vargas on the 10-day injured list. Left hand sprain.,official,matched
+678246,2025-08-03,2025-08-12,9,"Chicago White Sox placed 3B Miguel Vargas on the 10-day injured list retroactive to August 2, 2025. Left oblique strain.",official,matched
+678246,2025-08-12,2025-09-10,29,Chicago White Sox placed 3B Miguel Vargas on the 10-day injured list. Left hand sprain.,official,matched
 678394,2022-08-04,,,Boston Red Sox placed RHP Brayan Bello on the 15-day injured list. Left groin strain.,official,unmatched_or_ongoing
 678394,2022-08-24,,,Boston Red Sox placed RHP Brayan Bello on the 15-day injured list. Right elbow inflammation.,official,unmatched_or_ongoing
 678394,2023-03-30,2023-04-17,18,"Boston Red Sox placed RHP Brayan Bello on the 15-day injured list retroactive to March 27, 2023. Right elbow inflammation.",official,matched
 678394,2024-04-24,2024-05-12,18,"Boston Red Sox placed RHP Brayan Bello on the 15-day injured list retroactive to April 21, 2024. Right lat tightness.",official,matched
 678394,2025-03-27,2025-04-22,26,"Boston Red Sox placed RHP Brayan Bello on the 15-day injured list retroactive to March 24, 2025. Right shoulder strain.",official,matched
 678495,2024-08-15,2024-09-27,43,"San Francisco Giants placed RHP Randy Rodríguez on the 15-day injured list retroactive to August 14, 2024. Right elbow inflammation.",official,matched
-678495,2025-08-26,2025-11-06,72,"San Francisco Giants placed RHP Randy Rodríguez on the 15-day injured list retroactive to August 23, 2025. Right elbow sprain.",official,matched
+678495,2025-08-26,,,"San Francisco Giants placed RHP Randy Rodríguez on the 15-day injured list retroactive to August 23, 2025. Right elbow sprain.",official,unmatched_or_ongoing
+678495,2025-11-06,2025-11-06,0,San Francisco Giants placed RHP Randy Rodríguez on the 60-day injured list.,official,matched
 678662,2025-04-19,2025-05-16,27,"Colorado Rockies placed SS Ezequiel Tovar on the 10-day injured list retroactive to April 16, 2025. Left hip contusion.",official,matched
 678662,2025-06-06,2025-07-18,42,"Colorado Rockies placed SS Ezequiel Tovar on the 10-day injured list retroactive to June 3, 2025. Left oblique strain.",official,matched
 678692,2023-03-30,2023-05-12,43,"Minnesota Twins placed RHP Ronny Henriquez on the 15-day injured list retroactive to March 27, 2023. Right elbow inflammation.",official,matched
@@ -1555,15 +1557,15 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 680694,2022-06-24,2022-07-29,35,"Baltimore Orioles placed RHP Kyle Bradish on the 15-day injured list retroactive to June 21, 2022. Right shoulder inflammation.",official,matched
 680694,2023-04-05,2023-04-19,14,"Baltimore Orioles placed RHP Kyle Bradish on the 15-day injured list retroactive to April 4, 2023. Right foot contusion.",official,matched
 680694,2024-03-28,2024-05-02,35,"Baltimore Orioles placed RHP Kyle Bradish on the 15-day injured list retroactive to March 25, 2024. Right UCL sprain.",official,matched
-680694,2024-06-15,2024-11-04,142,Baltimore Orioles placed RHP Kyle Bradish on the 15-day injured list. Right UCL sprain.,official,matched
-680694,2024-11-04,,,Baltimore Orioles placed RHP Kyle Bradish on the 60-day injured list. Right elbow UCL surgery.,official,unmatched_or_ongoing
+680694,2024-06-15,,,Baltimore Orioles placed RHP Kyle Bradish on the 15-day injured list. Right UCL sprain.,official,unmatched_or_ongoing
+680694,2024-11-04,2024-11-04,0,Baltimore Orioles placed RHP Kyle Bradish on the 60-day injured list. Right elbow UCL surgery.,official,matched
 680694,2025-03-21,2025-08-26,158,Baltimore Orioles placed RHP Kyle Bradish on the 60-day injured list.,official,matched
 680694,2026-09-13,2026-11-02,50,Baltimore Orioles placed RHP Kyle Bradish on the 15-day injured list. Lower abdominal discomfort.,official,matched
 680695,2026-09-03,2026-11-02,60,Seattle Mariners placed CF Brennen Davis on the 60-day injured list. Left hamstring strain.,official,matched
 680700,2024-08-02,2024-09-23,52,"Tampa Bay Rays placed OF Richie Palacios on the 10-day injured list retroactive to August 1, 2024. Right knee sprain.",official,matched
 680700,2025-03-26,2025-04-17,22,"Tampa Bay Rays placed 2B Richie Palacios on the 10-day injured list retroactive to March 24, 2025. Right ring finger fracture.",official,matched
-680700,2025-04-18,,,Tampa Bay Rays placed LF Richie Palacios on the 10-day injured list. Right knee sprain.,official,unmatched_or_ongoing
-680700,2025-04-18,2025-09-01,136,Tampa Bay Rays placed LF Richie Palacios on the 60-day injured list.,official,matched
+680700,2025-04-18,,,Tampa Bay Rays placed LF Richie Palacios on the 60-day injured list.,official,unmatched_or_ongoing
+680700,2025-04-18,2025-09-01,136,Tampa Bay Rays placed LF Richie Palacios on the 10-day injured list. Right knee sprain.,official,matched
 680718,2026-03-07,2026-05-09,63,Toronto Blue Jays placed 3B Addison Barger on the 10-day injured list. Left ankle sprain.,official,matched
 680718,2026-05-11,2026-11-02,175,"Toronto Blue Jays placed RF Addison Barger on the 10-day injured list retroactive to May 10, 2026. Right elbow inflammation.",official,matched
 680723,2024-03-27,2024-11-01,219,"St. Louis Cardinals placed LHP Drew Rom on the 15-day injured list retroactive to March 25, 2024. Left shoulder biceps tendinitis.",official,matched
@@ -1997,8 +1999,8 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 701350,2025-09-03,2025-09-29,26,Boston Red Sox placed RF Roman Anthony on the 10-day injured list. Left oblique strain.,official,matched
 701350,2026-05-07,2026-08-30,115,"Boston Red Sox placed LF Roman Anthony on the 10-day injured list retroactive to May 5, 2026. Right wrist sprain.",official,matched
 701519,2026-03-25,2026-04-30,36,"Minnesota Twins placed RHP Travis Adams on the 15-day injured list retroactive to March 22, 2026. Right triceps strain.",official,matched
-701538,2025-04-08,2025-05-06,28,"San Diego Padres placed CF Jackson Merrill on the 10-day injured list retroactive to April 7, 2025. Right hamstring strain.",official,matched
-701538,2025-05-06,2025-06-22,47,San Diego Padres placed CF Jackson Merrill on the 10-day injured list. Concussion.,official,matched
+701538,2025-04-08,,,"San Diego Padres placed CF Jackson Merrill on the 10-day injured list retroactive to April 7, 2025. Right hamstring strain.",official,unmatched_or_ongoing
+701538,2025-05-06,2025-05-06,0,San Diego Padres placed CF Jackson Merrill on the 10-day injured list. Concussion.,official,matched
 701538,2025-08-23,2025-09-01,9,"San Diego Padres placed CF Jackson Merrill on the 10-day injured list retroactive to August 20, 2025. Left ankle sprain.",official,matched
 701581,2025-07-23,2025-09-29,68,"Minnesota Twins placed RHP David Festa on the 15-day injured list retroactive to July 22, 2025. Right shoulder inflammation.",official,matched
 701581,2026-03-25,2026-11-02,222,"Minnesota Twins placed RHP David Festa on the 15-day injured list retroactive to March 22, 2026. Right shoulder impingement.",official,matched
@@ -2087,7 +2089,6 @@ mlb_id,il_start,il_end,il_days,injury_description_verbatim,record_type,status
 677976,2022-03-21,,,Minnesota Twins placed RHP Randy Dobnak on the 60-day injured list. Right middle finger strain.,official,unmatched_or_ongoing
 678011,2026-09-13,,,Boston Red Sox placed 2B Anthony Seigler on the 10-day injured list. Right wrist inflammation.,official,unmatched_or_ongoing
 678020,2026-07-04,,,"Colorado Rockies placed RHP Seth Halvorsen on the 15-day injured list retroactive to July 1, 2026. Right shoulder inflammation.",official,unmatched_or_ongoing
-678495,2025-11-06,,,San Francisco Giants placed RHP Randy Rodríguez on the 60-day injured list.,official,unmatched_or_ongoing
 678554,2026-07-29,,,"Boston Red Sox placed 3B Curtis Mead on the 10-day injured list retroactive to July 28, 2026. Left wrist tracture.",official,unmatched_or_ongoing
 680728,2026-03-25,,,"Arizona Diamondbacks placed C Adrian Del Castillo on the 10-day injured list retroactive to March 22, 2026. Left calf strain.",official,unmatched_or_ongoing
 680730,2026-06-29,,,Washington Nationals placed LHP Mitchell Parker on the 15-day injured list. Left elbow inflammation.,official,unmatched_or_ongoing

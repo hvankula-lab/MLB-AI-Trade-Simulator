@@ -1,17 +1,17 @@
 dataset,url,last_updated,note
-players/roster,https://statsapi.mlb.com/api/v1/teams/{teamId}/roster?rosterType=40Man&season=2026,2026-12-14,
-players/bio,https://statsapi.mlb.com/api/v1/people?personIds=...,2026-12-14,
-hitting/pitching/defense,"https://statsapi.mlb.com/api/v1/people?personIds=...&hydrate=stats(group=[hitting,pitching,fielding],type=[season,seasonAdvanced,sabermetrics],season=YYYY,sportId=1)",2026-12-14,WAR/wRC+/FIP/xFIP only present if API returns the sabermetrics block; otherwise null
-statcast_batting,https://baseballsavant.mlb.com/leaderboard/custom,2026-12-14,Baseball Savant CSV leaderboard; column names are Savant's own
-statcast_pitching,https://baseballsavant.mlb.com/leaderboard/custom,2026-12-14,Baseball Savant CSV leaderboard; column names are Savant's own
-pitch_arsenal,https://baseballsavant.mlb.com/leaderboard/pitch-arsenal-stats,2026-12-14,Baseball Savant CSV leaderboard; column names are Savant's own
-pitch_arsenal_speed,https://baseballsavant.mlb.com/leaderboard/pitch-arsenals,2026-12-14,Baseball Savant CSV leaderboard; column names are Savant's own
-pitch_arsenal_spin,https://baseballsavant.mlb.com/leaderboard/pitch-arsenals,2026-12-14,Baseball Savant CSV leaderboard; column names are Savant's own
-baserunning_sprint_speed,https://baseballsavant.mlb.com/leaderboard/sprint_speed,2026-12-14,Baseball Savant CSV leaderboard; column names are Savant's own
-defense_oaa,https://baseballsavant.mlb.com/leaderboard/outs_above_average,2026-12-14,Baseball Savant CSV leaderboard; column names are Savant's own
-injuries,https://statsapi.mlb.com/api/v1/transactions?startDate=YYYY-01-01&endDate=YYYY-12-31&sportId=1,2026-12-14,IL placements/activations; injury wording verbatim; il_days derived from transaction dates
-contracts,inputs/contracts.csv,2026-12-14,User-supplied (e.g. Spotrac/Cot's/MLB Pipeline/FanGraphs); see source_url column
-prospects,inputs/prospects.csv,2026-12-14,User-supplied (e.g. Spotrac/Cot's/MLB Pipeline/FanGraphs); see source_url column
-external_advanced,inputs/external_advanced.csv,2026-12-14,User-supplied (e.g. Spotrac/Cot's/MLB Pipeline/FanGraphs); see source_url column
-projections,computed locally,2026-12-14,Marcel-style model; NOT official; see method column
-trade_values,computed locally,2026-12-14,Assumptions in CONFIG; NOT official
+players/roster,https://statsapi.mlb.com/api/v1/teams/{teamId}/roster?rosterType=40Man&season=2026,2026-12-20,
+players/bio,https://statsapi.mlb.com/api/v1/people?personIds=...,2026-12-20,
+hitting/pitching/defense,"https://statsapi.mlb.com/api/v1/people?personIds=...&hydrate=stats(group=[hitting,pitching,fielding],type=[season,seasonAdvanced,sabermetrics],season=YYYY,sportId=1)",2026-12-20,WAR/wRC+/FIP/xFIP only present if API returns the sabermetrics block; otherwise null
+statcast_batting,https://baseballsavant.mlb.com/leaderboard/custom,2026-12-20,Baseball Savant CSV leaderboard; column names are Savant's own
+statcast_pitching,https://baseballsavant.mlb.com/leaderboard/custom,2026-12-20,Baseball Savant CSV leaderboard; column names are Savant's own
+pitch_arsenal,https://baseballsavant.mlb.com/leaderboard/pitch-arsenal-stats,2026-12-20,Baseball Savant CSV leaderboard; column names are Savant's own
+pitch_arsenal_speed,https://baseballsavant.mlb.com/leaderboard/pitch-arsenals,2026-12-20,Baseball Savant CSV leaderboard; column names are Savant's own
+pitch_arsenal_spin,https://baseballsavant.mlb.com/leaderboard/pitch-arsenals,2026-12-20,Baseball Savant CSV leaderboard; column names are Savant's own
+baserunning_sprint_speed,https://baseballsavant.mlb.com/leaderboard/sprint_speed,2026-12-20,Baseball Savant CSV leaderboard; column names are Savant's own
+defense_oaa,https://baseballsavant.mlb.com/leaderboard/outs_above_average,2026-12-20,Baseball Savant CSV leaderboard; column names are Savant's own
+injuries,https://statsapi.mlb.com/api/v1/transactions?startDate=YYYY-01-01&endDate=YYYY-12-31&sportId=1,2026-12-20,IL placements/activations; injury wording verbatim; il_days derived from transaction dates
+contracts,inputs/contracts.csv,2026-12-20,User-supplied (e.g. Spotrac/Cot's/MLB Pipeline/FanGraphs); see source_url column
+prospects,inputs/prospects.csv,2026-12-20,User-supplied (e.g. Spotrac/Cot's/MLB Pipeline/FanGraphs); see source_url column
+external_advanced,inputs/external_advanced.csv,2026-12-20,User-supplied (e.g. Spotrac/Cot's/MLB Pipeline/FanGraphs); see source_url column
+projections,computed locally,2026-12-20,Marcel-style model; NOT official; see method column
+trade_values,computed locally,2026-12-20,Assumptions in CONFIG; NOT official

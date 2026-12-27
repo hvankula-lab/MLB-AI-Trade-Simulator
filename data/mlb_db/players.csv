@@ -207,8 +207,8 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 660787,Yerry De los Santos,147,New York Yankees,NYY,P,,29,1997-12-12,"6' 3""",75,230,R,R,2022-05-25,,Active,A,True,73,official
 660825,Eduard Bazardo,136,Seattle Mariners,SEA,P,,31,1995-09-01,"6' 0""",72,190,R,R,2021-04-14,,Active,A,True,83,official
 660844,Leo Rivas,136,Seattle Mariners,SEA,3B,2B|SS,29,1997-10-10,"5' 7""",67,150,S,R,2024-04-28,,Active,A,True,76,official
-660853,Enyel De Los Santos,113,Cincinnati Reds,CIN,P,,30,1995-12-25,"6' 3""",75,235,R,R,2018-07-10,,Active,A,True,65,official
-661388,William Contreras,158,Milwaukee Brewers,MIL,C,DH,28,1997-12-24,"5' 10""",70,217,R,R,2020-07-24,,Active,A,True,24,official
+660853,Enyel De Los Santos,113,Cincinnati Reds,CIN,P,,31,1995-12-25,"6' 3""",75,235,R,R,2018-07-10,,Active,A,True,65,official
+661388,William Contreras,158,Milwaukee Brewers,MIL,C,DH,29,1997-12-24,"5' 10""",70,217,R,R,2020-07-24,,Active,A,True,24,official
 661395,Jhoan Duran,143,Philadelphia Phillies,PHI,P,,28,1998-01-08,"6' 5""",77,230,R,R,2022-04-08,,Active,A,True,59,official
 661563,Luis Gil,116,Detroit Tigers,DET,P,,28,1998-06-03,"6' 3""",75,215,R,R,2021-08-03,,Active,A,True,81,official
 662139,Daulton Varsho,143,Philadelphia Phillies,PHI,CF,LF,30,1996-07-02,"5' 8""",68,207,L,R,2020-07-30,,Active,A,True,9,official
@@ -234,7 +234,7 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 663623,Jake Irvin,120,Washington Nationals,WSH,P,,29,1997-02-18,"6' 6""",78,234,R,R,2023-05-03,,Active,A,True,27,official
 663647,Ke'Bryan Hayes,113,Cincinnati Reds,CIN,3B,,29,1997-01-28,"5' 11""",71,215,R,R,2020-09-01,,Active,A,True,3,official
 663656,Kyle Tucker,119,Los Angeles Dodgers,LAD,RF,DH,29,1997-01-17,"6' 3""",75,212,L,R,2018-07-07,,Active,A,True,23,official
-663687,Hogan Harris,133,Athletics,ATH,P,,29,1996-12-26,"6' 3""",75,230,R,L,2023-04-14,,Active,A,True,36,official
+663687,Hogan Harris,133,Athletics,ATH,P,,30,1996-12-26,"6' 3""",75,230,R,L,2023-04-14,,Active,A,True,36,official
 663698,Joey Bart,112,Chicago Cubs,CHC,C,DH,30,1996-12-15,"6' 2""",74,242,R,R,2020-08-20,,Active,A,True,25,official
 663704,James McArthur,136,Seattle Mariners,SEA,P,,30,1996-12-11,"6' 7""",79,230,R,R,2023-06-28,,Active,A,True,52,official
 663728,Cal Raleigh,136,Seattle Mariners,SEA,C,DH,30,1996-11-26,"6' 2""",74,235,S,R,2021-07-11,,Active,A,True,29,official
@@ -525,7 +525,7 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 677944,Slade Cecconi,114,Cleveland Guardians,CLE,P,,27,1999-06-24,"6' 4""",76,219,R,R,2023-08-02,,Active,A,True,44,official
 677951,Bobby Witt Jr.,118,Kansas City Royals,KC,SS,,26,2000-06-14,"6' 1""",73,200,R,R,2022-04-07,,Active,A,True,7,official
 677952,Braxton Ashcraft,134,Pittsburgh Pirates,PIT,P,,27,1999-10-05,"6' 5""",77,218,L,R,2025-05-26,,Active,A,True,35,official
-677955,Jaden Hill,115,Colorado Rockies,COL,P,,26,1999-12-22,"6' 4""",76,260,R,R,2024-09-07,,Active,A,True,0,official
+677955,Jaden Hill,115,Colorado Rockies,COL,P,,27,1999-12-22,"6' 4""",76,260,R,R,2024-09-07,,Active,A,True,0,official
 677958,Kumar Rocker,140,Texas Rangers,TEX,P,,27,1999-11-22,"6' 5""",77,245,R,R,2024-09-12,,Active,A,True,80,official
 677960,Ryan Weathers,147,New York Yankees,NYY,P,,27,1999-12-17,"6' 1""",73,230,R,L,2020-10-06,,Active,A,True,40,official
 677961,Cole Wilcox,136,Seattle Mariners,SEA,P,,27,1999-07-14,"6' 5""",77,232,R,R,2025-09-19,,Active,A,True,43,official
@@ -533,7 +533,7 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 678009,Parker Meadows,116,Detroit Tigers,DET,CF,,27,1999-11-02,"6' 5""",77,205,L,R,2023-08-21,,Active,A,True,22,official
 678011,Anthony Seigler,111,Boston Red Sox,BOS,2B,3B,27,1999-06-20,"5' 9""",69,192,S,S,2025-07-02,,Active,A,True,48,official
 678020,Seth Halvorsen,119,Los Angeles Dodgers,LAD,P,,26,2000-02-18,"6' 2""",74,243,R,R,2024-08-30,,Active,A,True,56,official
-678022,Jack Perkins,133,Athletics,ATH,P,,26,1999-12-26,"6' 1""",73,220,R,R,2025-06-22,,Active,A,True,50,official
+678022,Jack Perkins,133,Athletics,ATH,P,,27,1999-12-26,"6' 1""",73,220,R,R,2025-06-22,,Active,A,True,50,official
 678024,Mike Vasil,145,Chicago White Sox,CWS,P,,26,2000-03-19,"6' 5""",77,225,L,R,2025-03-31,,Active,A,True,61,official
 678061,Ray Kerr,144,Atlanta Braves,ATL,P,,32,1994-09-10,"6' 3""",75,185,L,L,2022-04-24,,Active,A,True,62,official
 678142,Cedric De Grandpre,144,Atlanta Braves,ATL,P,,24,2002-01-25,"6' 2""",74,210,R,R,,,Active,A,True,,official
@@ -626,7 +626,7 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 681916,Dylan Smith,137,San Francisco Giants,SF,P,,26,2000-05-28,"6' 2""",74,180,R,R,2025-06-02,,Active,A,True,66,official
 681973,Josh Hendrickson,117,Houston Astros,HOU,P,,29,1997-09-18,"6' 4""",76,215,L,L,2026-09-23,,Active,A,True,61,official
 681982,Grant Anderson,158,Milwaukee Brewers,MIL,P,,29,1997-06-21,"6' 0""",72,213,R,R,2023-05-30,,Active,A,True,56,official
-681987,Nate Eaton,133,Athletics,ATH,LF,3B|CF|RF,29,1996-12-22,"5' 11""",71,200,R,R,2022-07-14,,Active,A,True,13,official
+681987,Nate Eaton,133,Athletics,ATH,LF,3B|CF|RF,30,1996-12-22,"5' 11""",71,200,R,R,2022-07-14,,Active,A,True,13,official
 682003,Garrett Martin,147,New York Yankees,NYY,RF,,26,2000-06-28,"6' 3""",75,217,R,R,,,Active,A,True,,official
 682052,Jacob Lopez,133,Athletics,ATH,P,,28,1998-03-11,"6' 4""",76,220,L,L,2023-08-14,,Active,A,True,57,official
 682120,Tim Herrin,114,Cleveland Guardians,CLE,P,,30,1996-10-08,"6' 6""",78,230,L,L,2023-04-02,,Active,A,True,29,official
@@ -702,7 +702,7 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 685801,Hunter Bigge,133,Athletics,ATH,P,,28,1998-06-12,"6' 0""",72,215,R,R,2024-07-09,,Active,A,True,,official
 686217,Sal Frelick,158,Milwaukee Brewers,MIL,RF,CF|LF,26,2000-04-19,"5' 9""",69,191,L,R,2023-07-22,,Active,A,True,10,official
 686218,Emmet Sheehan,119,Los Angeles Dodgers,LAD,P,,27,1999-11-15,"6' 5""",77,220,R,R,2023-06-16,,Active,A,True,80,official
-686228,Juan Burgos,109,Arizona Diamondbacks,AZ,P,,26,1999-12-22,"6' 0""",72,190,R,R,2025-07-01,,Active,A,True,52,official
+686228,Juan Burgos,109,Arizona Diamondbacks,AZ,P,,27,1999-12-22,"6' 0""",72,190,R,R,2025-07-01,,Active,A,True,52,official
 686452,Drew Millas,120,Washington Nationals,WSH,C,,28,1998-01-15,"6' 0""",72,204,S,R,2023-08-28,,Active,A,True,14,official
 686469,Vinnie Pasquantino,118,Kansas City Royals,KC,1B,DH,29,1997-10-10,"6' 3""",75,245,L,L,2022-06-28,,Active,A,True,9,official
 686475,Tyler Tolbert,118,Kansas City Royals,KC,SS,2B|CF|LF|RF,28,1998-01-27,"5' 10""",70,185,R,R,2025-03-31,,Active,A,True,2,official
@@ -725,7 +725,7 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 686780,Pedro Pagés,138,St. Louis Cardinals,STL,C,,28,1998-09-17,"5' 11""",71,245,R,R,2024-04-07,,Active,A,True,43,official
 686790,Trevor McDonald,137,San Francisco Giants,SF,P,,25,2001-02-26,"6' 0""",72,205,R,R,2024-09-29,,Active,A,True,72,official
 686797,Brooks Lee,142,Minnesota Twins,MIN,3B,2B|SS,25,2001-02-14,"6' 0""",72,205,S,R,2024-07-03,,Active,A,True,22,official
-686799,Jack Kochanowicz,108,Los Angeles Angels,LAA,P,,25,2000-12-22,"6' 7""",79,228,L,R,2024-07-11,,Active,A,True,41,official
+686799,Jack Kochanowicz,108,Los Angeles Angels,LAA,P,,26,2000-12-22,"6' 7""",79,228,L,R,2024-07-11,,Active,A,True,41,official
 686930,Mason Barnett,133,Athletics,ATH,P,,26,2000-11-07,"6' 0""",72,218,R,R,2025-08-30,,Active,A,True,63,official
 686934,Alex McFarlane,143,Philadelphia Phillies,PHI,P,,25,2001-06-09,"6' 3""",75,215,R,R,2026-07-22,,Active,A,True,47,official
 686948,Drake Baldwin,144,Atlanta Braves,ATL,C,DH,25,2001-03-28,"6' 0""",72,225,L,R,2025-03-27,,Active,A,True,30,official
@@ -832,7 +832,7 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 691384,Luis Perales,120,Washington Nationals,WSH,P,,23,2003-04-14,"6' 0""",72,160,R,R,2026-08-26,,Active,A,True,43,official
 691406,Junior Caminero,139,Tampa Bay Rays,TB,3B,,23,2003-07-05,"6' 1""",73,220,R,R,2023-09-23,,Active,A,True,13,official
 691414,Yorman Gómez,114,Cleveland Guardians,CLE,P,,24,2002-11-10,"5' 11""",71,200,R,R,,,Active,A,True,95,official
-691441,Cristian Mena,109,Arizona Diamondbacks,AZ,P,,23,2002-12-21,"6' 2""",74,215,R,R,2024-07-03,,Active,A,True,64,official
+691441,Cristian Mena,109,Arizona Diamondbacks,AZ,P,,24,2002-12-21,"6' 2""",74,215,R,R,2024-07-03,,Active,A,True,64,official
 691458,Blaze Jordan,138,St. Louis Cardinals,STL,3B,1B,24,2002-12-19,"6' 1""",73,220,R,R,2026-06-12,,Active,A,True,33,official
 691587,Eury Pérez,146,Miami Marlins,MIA,P,,23,2003-04-15,"6' 8""",80,220,R,R,2023-05-12,,Active,A,True,39,official
 691594,Javier Sanoja,146,Miami Marlins,MIA,3B,2B|CF|LF|P|RF|SS,24,2002-09-03,"5' 7""",67,150,R,R,2024-09-07,,Active,A,True,8,official
@@ -849,7 +849,7 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 691781,Brady House,120,Washington Nationals,WSH,3B,DH,23,2003-06-04,"6' 4""",76,208,R,R,2025-06-16,,Active,A,True,12,official
 691783,Jordan Lawlar,109,Arizona Diamondbacks,AZ,CF,3B|LF,24,2002-07-17,"6' 0""",72,195,R,R,2023-09-07,,Active,A,True,10,official
 691785,Marcelo Mayer,137,San Francisco Giants,SF,2B,3B|SS,24,2002-12-12,"6' 3""",75,188,L,R,2025-05-24,,Active,A,True,7,official
-691788,Joe Mack,146,Miami Marlins,MIA,C,,23,2002-12-27,"6' 0""",72,210,L,R,2026-05-04,,Active,A,True,34,official
+691788,Joe Mack,146,Miami Marlins,MIA,C,,24,2002-12-27,"6' 0""",72,210,L,R,2026-05-04,,Active,A,True,34,official
 691799,Grant Taylor,145,Chicago White Sox,CWS,P,,24,2002-05-20,"6' 3""",75,230,R,R,2025-06-10,,Active,A,True,31,official
 691858,Jared Serna,146,Miami Marlins,MIA,2B,,24,2002-06-01,"5' 7""",67,174,R,R,2026-09-01,,Active,A,True,68,official
 691946,George Klassen,108,Los Angeles Angels,LAA,P,,24,2002-01-26,"6' 2""",74,195,R,R,2026-04-05,,Active,A,True,58,official
@@ -1036,7 +1036,7 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 702056,Trey Yesavage,141,Toronto Blue Jays,TOR,P,,23,2003-07-28,"6' 4""",76,225,R,R,2025-09-15,,Active,A,True,39,official
 702070,Noah Cameron,118,Kansas City Royals,KC,P,,27,1999-07-17,"6' 3""",75,220,L,L,2025-04-30,,Active,A,True,65,official
 702153,Brian Fitzpatrick,158,Milwaukee Brewers,MIL,P,,26,2000-06-01,"6' 7""",79,225,S,L,2026-04-29,,Active,A,True,35,official
-702176,Alan Roden,142,Minnesota Twins,MIN,RF,LF,26,1999-12-22,"5' 11""",71,215,L,R,2025-03-27,,Active,A,True,18,official
+702176,Alan Roden,142,Minnesota Twins,MIN,RF,LF,27,1999-12-22,"5' 11""",71,215,L,R,2025-03-27,,Active,A,True,18,official
 702193,Andrew Morris,142,Minnesota Twins,MIN,P,,25,2001-09-01,"6' 0""",72,195,R,R,2026-04-12,,Active,A,True,78,official
 702222,Justin Crawford,143,Philadelphia Phillies,PHI,CF,,22,2004-01-13,"6' 2""",74,188,L,R,2026-03-26,,Active,A,True,2,official
 702258,Druw Jones,109,Arizona Diamondbacks,AZ,CF,,23,2003-11-28,"6' 2""",74,180,R,R,,,Active,A,True,,official
@@ -1067,7 +1067,7 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 703445,Adam Serwinowski,119,Los Angeles Dodgers,LAD,P,,22,2004-06-07,"6' 5""",77,191,L,L,,,Active,A,True,,official
 703492,Nick Morabito,121,New York Mets,NYM,LF,,23,2003-05-07,"5' 10""",70,185,R,R,2026-05-19,,Active,A,True,55,official
 703520,Brett Bateman,141,Toronto Blue Jays,TOR,CF,RF,24,2002-03-19,"5' 10""",70,170,L,L,2026-08-07,,Active,A,True,5,official
-703601,Max Clark,116,Detroit Tigers,DET,CF,,21,2004-12-21,"5' 11""",71,205,L,L,2026-07-31,,Active,A,True,8,official
+703601,Max Clark,116,Detroit Tigers,DET,CF,,22,2004-12-21,"5' 11""",71,205,L,L,2026-07-31,,Active,A,True,8,official
 703607,Henry Bolte,133,Athletics,ATH,CF,LF,23,2003-08-04,"6' 3""",75,195,R,R,2026-05-13,,Active,A,True,33,official
 703615,Jose Cabrera,109,Arizona Diamondbacks,AZ,P,,24,2002-05-30,"6' 3""",75,235,R,R,2026-06-21,,Active,A,True,53,official
 703725,Luis Gastelum,138,St. Louis Cardinals,STL,P,,25,2001-09-27,"6' 2""",74,175,R,R,2026-07-08,,Active,A,True,72,official
@@ -1077,7 +1077,7 @@ mlb_id,full_name,team_id,team_name,team_abbr,position,secondary_positions,age,bi
 800060,Xavier Isaac,139,Tampa Bay Rays,TB,1B,,23,2003-12-17,"6' 3""",75,240,L,L,,,Active,A,True,,official
 800198,Cristofer Torin,109,Arizona Diamondbacks,AZ,2B,,21,2005-05-26,"5' 9""",69,155,R,R,,,Active,A,True,,official
 800208,Axiel Plaz,134,Pittsburgh Pirates,PIT,C,,21,2005-08-12,"5' 11""",71,165,R,R,,,Active,A,True,,official
-800286,Wellington Aracena,109,Arizona Diamondbacks,AZ,P,,21,2004-12-27,"6' 3""",75,180,R,R,,,Active,A,True,,official
+800286,Wellington Aracena,109,Arizona Diamondbacks,AZ,P,,22,2004-12-27,"6' 3""",75,180,R,R,,,Active,A,True,,official
 800305,Jesús  Báez,138,St. Louis Cardinals,STL,SS,,21,2005-02-26,"5' 10""",70,180,R,R,,,Active,A,True,29,official
 800311,Didier Fuentes,144,Atlanta Braves,ATL,P,,21,2005-06-17,"6' 0""",72,170,R,R,2025-06-20,,Active,A,True,72,official
 800325,Luis Lara,158,Milwaukee Brewers,MIL,RF,CF,22,2004-11-17,"5' 7""",67,169,S,R,2026-07-07,,Active,A,True,18,official
